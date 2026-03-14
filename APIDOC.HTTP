@@ -1,0 +1,69 @@
+# api call for register
+###
+POST http://127.0.0.1:8000/register/
+Content-Type: application/json
+
+{
+    "username":"user",
+    "email":"user@gmail.com",
+    "password":"user123"
+}
+
+
+# api call for token
+###
+POST http://127.0.0.1:8000/token/
+Content-Type: application/json
+
+{
+    "username":"user",
+    "password":"user123"
+}
+
+
+# api call for create feedback
+###
+POST http://127.0.0.1:8000/feedback/
+Content-Type: application/json
+Authorization: Token 4f3ad3642bd2ff8002a3c3c6f42bbe4e6dce8ee9
+
+{
+    "student_name":"yash",
+    "course_name":"react",
+    "message":"covers all topic",
+    "rating":4
+}
+
+
+# api call for list feedback
+###
+GET http://127.0.0.1:8000/feedback/
+Accept : application/json
+Authorization: Token 4f3ad3642bd2ff8002a3c3c6f42bbe4e6dce8ee9
+
+
+# api call for retrieve feedback
+###
+GET http://127.0.0.1:8000/feedback/2/
+Accept : application/json
+Authorization: Token 4f3ad3642bd2ff8002a3c3c6f42bbe4e6dce8ee9
+
+
+# api call for update feedback
+###
+PUT http://127.0.0.1:8000/feedback/2/
+Content-Type : application/json
+Authorization: Token 4f3ad3642bd2ff8002a3c3c6f42bbe4e6dce8ee9
+
+{
+    "student_name": "vivek",
+  "course_name": "react",
+  "message": "covers all topic",
+  "rating": 3
+}
+
+
+# api call for delete feedback
+###
+DELETE http://127.0.0.1:8000/feedback/3/
+Authorization: Token 4f3ad3642bd2ff8002a3c3c6f42bbe4e6dce8ee9
